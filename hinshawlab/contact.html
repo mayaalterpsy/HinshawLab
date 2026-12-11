@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact | The Hinshaw Lab</title>
+<meta name="description" content="The Hinshaw Lab at UC Berkeley.">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className = "js";</script>
+</head>
+<body class="inner">
+
+<!-- ===== MENU BAR (the same on every page; to add or rename a menu item, change it on each page) ===== -->
+<header class="topbar" id="topbar">
+  <div class="bar">
+    <a class="logo" href="index.html" id="logo">Hinshaw Lab</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="team.html">Team</a>
+      <a href="projects.html">Projects</a>
+      <a href="press.html">Press &amp; Presentations</a>
+      <a href="alumni.html">Alumni</a>
+      <a href="resources.html">Resources</a>
+      <a href="contact.html" class="current" aria-current="page">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ===== PAGE TITLE ===== -->
+<div class="page-title">
+  <div class="wrap">
+    <h1>Contact Us</h1>
+    <span class="bar-rule"></span>
+  </div>
+</div>
+
+<section class="section">
+  <div class="wrap contact-grid">
+    <!-- MAP. To change the location: open openstreetmap.org, find the building, press Share,
+         choose "HTML" and paste the iframe's src="..." address below (replace the whole src text). -->
+    <div class="map-wrap">
+      <iframe title="Map of the lab's building" loading="lazy"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=-122.2640%2C37.8680%2C-122.2520%2C37.8760&amp;layer=mapnik"></iframe>
+    </div>
+    <div class="card contact-card">
+      <h2>The Hinshaw Lab</h2>
+      <dl class="contact-list">
+        <div><dt>Address</dt><dd>[Building name]<br>[Street address]<br>Berkeley, CA [ZIP]</dd></div>
+        <div><dt>Phone</dt><dd>[(000) 000-0000]</dd></div>
+        <div><dt>Fax</dt><dd>[(000) 000-0000]</dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:[lab-email@berkeley.edu]">[lab-email@berkeley.edu]</a></dd></div>
+        <div><dt>Building access</dt><dd>[How visitors get in: entrance, hours, parking, accessibility.]</dd></div>
+        <!-- COPY a <div><dt>Label</dt><dd>Text</dd></div> line to add more details. -->
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== FOOTER (the same on every page) ===== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <strong>The Hinshaw Lab</strong><br>
+      [Department name] &middot; University of California, Berkeley<br>
+      [Street address], Berkeley, CA [ZIP]<br>
+      <a href="mailto:[lab-email@berkeley.edu]">[lab-email@berkeley.edu]</a>
+    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="team.html">Team</a>
+      <a href="projects.html">Projects</a>
+      <a href="press.html">Press &amp; Presentations</a>
+      <a href="alumni.html">Alumni</a>
+      <a href="resources.html">Resources</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="foot-note">&copy; [Year] The Hinshaw Lab, University of California, Berkeley. Last updated [Month Year].</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

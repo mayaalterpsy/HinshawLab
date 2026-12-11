@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Team | The Hinshaw Lab</title>
+<meta name="description" content="The Hinshaw Lab at UC Berkeley.">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className = "js";</script>
+</head>
+<body class="inner">
+
+<!-- ===== MENU BAR (the same on every page; to add or rename a menu item, change it on each page) ===== -->
+<header class="topbar" id="topbar">
+  <div class="bar">
+    <a class="logo" href="index.html" id="logo">Hinshaw Lab</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="team.html" class="current" aria-current="page">Team</a>
+      <a href="projects.html">Projects</a>
+      <a href="press.html">Press &amp; Presentations</a>
+      <a href="alumni.html">Alumni</a>
+      <a href="resources.html">Resources</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ===== PAGE TITLE ===== -->
+<div class="page-title">
+  <div class="wrap">
+    <h1>The Team</h1>
+    <p class="sub">Click a photo to read a bio</p>
+    <span class="bar-rule"></span>
+  </div>
+</div>
+
+<section class="section">
+  <div class="wrap">
+<!-- HOW TO EDIT THE TEAM
+  1. Each person is one <div class="person reveal"> ... </div> block. COPY a whole block to add someone,
+     and paste it inside the same group (<div class="people">).
+  2. Change the photo file name in src="..." (put the photo in images/team/), the name, and the title.
+     No photo yet? Delete the whole <img ...> tag and the "[Photo]" box will show.
+  3. The text inside <div class="bio-data" hidden> is what shows in the pop-up when someone clicks:
+     the bio paragraph(s), plus one <li><a href="..."> for each link (email links look like mailto:name@berkeley.edu).
+     Delete any link you don't need.
+  4. To move someone to another group, cut their block and paste it into that group.
+-->
+    <h2 class="group-title">Principal Investigator</h2>
+    <div class="people">
+        <div class="person reveal">
+          <button class="person-card" type="button" aria-haspopup="dialog">
+            <span class="photo"><img src="images/team/hinshaw.jpg" alt="Stephen P. Hinshaw, Ph.D."></span>
+            <span class="p-name">Stephen P. Hinshaw, Ph.D.</span>
+            <span class="p-title">Professor and Principal Investigator</span>
+          </button>
+          <div class="bio-data" hidden>
+            <p>[Replace with Dr. Hinshaw's bio.]</p>
+            <ul class="bio-links">
+              <li><a href="mailto:[email@berkeley.edu]">Email</a></li>
+              <li><a href="#">Website</a></li>
+              <li><a href="#">Publications</a></li>
+            </ul>
+          </div>
+        </div>
+    </div>
+
+    <h2 class="group-title">Graduate Students</h2>
+    <div class="people">
+        <div class="person reveal">
+          <button class="person-card" type="button" aria-haspopup="dialog">
+            <span class="photo">[Photo]</span>
+            <span class="p-name">[First Last]</span>
+            <span class="p-title">Ph.D. student</span>
+          </button>
+          <div class="bio-data" hidden>
+            <p>[Short bio.]</p>
+            <ul class="bio-links">
+              <li><a href="mailto:[email@berkeley.edu]">Email</a></li>
+              <li><a href="#">Website</a></li>
+              <li><a href="#">Publications</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="person reveal">
+          <button class="person-card" type="button" aria-haspopup="dialog">
+            <span class="photo">[Photo]</span>
+            <span class="p-name">[First Last]</span>
+            <span class="p-title">Ph.D. student</span>
+          </button>
+          <div class="bio-data" hidden>
+            <p>[Short bio.]</p>
+            <ul class="bio-links">
+              <li><a href="mailto:[email@berkeley.edu]">Email</a></li>
+              <li><a href="#">Website</a></li>
+              <li><a href="#">Publications</a></li>
+            </ul>
+          </div>
+        </div>
+    </div>
+
+    <h2 class="group-title">Postbaccalaureates</h2>
+    <div class="people">
+        <div class="person reveal">
+          <button class="person-card" type="button" aria-haspopup="dialog">
+            <span class="photo">[Photo]</span>
+            <span class="p-name">[First Last]</span>
+            <span class="p-title">Postbaccalaureate researcher</span>
+          </button>
+          <div class="bio-data" hidden>
+            <p>[Short bio.]</p>
+            <ul class="bio-links">
+              <li><a href="mailto:[email@berkeley.edu]">Email</a></li>
+              <li><a href="#">Website</a></li>
+              <li><a href="#">Publications</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="person reveal">
+          <button class="person-card" type="button" aria-haspopup="dialog">
+            <span class="photo">[Photo]</span>
+            <span class="p-name">[First Last]</span>
+            <span class="p-title">Postbaccalaureate researcher</span>
+          </button>
+          <div class="bio-data" hidden>
+            <p>[Short bio.]</p>
+            <ul class="bio-links">
+              <li><a href="mailto:[email@berkeley.edu]">Email</a></li>
+              <li><a href="#">Website</a></li>
+              <li><a href="#">Publications</a></li>
+            </ul>
+          </div>
+        </div>
+    </div>
+
+    <h2 class="group-title">Postdoctoral Scholars</h2>
+    <div class="people">
+        <div class="person reveal">
+          <button class="person-card" type="button" aria-haspopup="dialog">
+            <span class="photo">[Photo]</span>
+            <span class="p-name">[First Last]</span>
+            <span class="p-title">Postdoctoral scholar</span>
+          </button>
+          <div class="bio-data" hidden>
+            <p>[Short bio.]</p>
+            <ul class="bio-links">
+              <li><a href="mailto:[email@berkeley.edu]">Email</a></li>
+              <li><a href="#">Website</a></li>
+              <li><a href="#">Publications</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="person reveal">
+          <button class="person-card" type="button" aria-haspopup="dialog">
+            <span class="photo">[Photo]</span>
+            <span class="p-name">[First Last]</span>
+            <span class="p-title">Postdoctoral scholar</span>
+          </button>
+          <div class="bio-data" hidden>
+            <p>[Short bio.]</p>
+            <ul class="bio-links">
+              <li><a href="mailto:[email@berkeley.edu]">Email</a></li>
+              <li><a href="#">Website</a></li>
+              <li><a href="#">Publications</a></li>
+            </ul>
+          </div>
+        </div>
+    </div>
+
+    <h2 class="group-title">Lab Manager</h2>
+    <div class="people">
+        <div class="person reveal">
+          <button class="person-card" type="button" aria-haspopup="dialog">
+            <span class="photo">[Photo]</span>
+            <span class="p-name">[First Last]</span>
+            <span class="p-title">Lab manager</span>
+          </button>
+          <div class="bio-data" hidden>
+            <p>[Short bio.]</p>
+            <ul class="bio-links">
+              <li><a href="mailto:[email@berkeley.edu]">Email</a></li>
+              <li><a href="#">Website</a></li>
+              <li><a href="#">Publications</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="person reveal">
+          <button class="person-card" type="button" aria-haspopup="dialog">
+            <span class="photo">[Photo]</span>
+            <span class="p-name">[First Last]</span>
+            <span class="p-title">Lab manager</span>
+          </button>
+          <div class="bio-data" hidden>
+            <p>[Short bio.]</p>
+            <ul class="bio-links">
+              <li><a href="mailto:[email@berkeley.edu]">Email</a></li>
+              <li><a href="#">Website</a></li>
+              <li><a href="#">Publications</a></li>
+            </ul>
+          </div>
+        </div>
+    </div>
+
+    <h2 class="group-title">Affiliated Individuals</h2>
+    <div class="people">
+        <div class="person reveal">
+          <button class="person-card" type="button" aria-haspopup="dialog">
+            <span class="photo">[Photo]</span>
+            <span class="p-name">[First Last]</span>
+            <span class="p-title">[Affiliation / role]</span>
+          </button>
+          <div class="bio-data" hidden>
+            <p>[Short bio.]</p>
+            <ul class="bio-links">
+              <li><a href="mailto:[email@berkeley.edu]">Email</a></li>
+              <li><a href="#">Website</a></li>
+              <li><a href="#">Publications</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="person reveal">
+          <button class="person-card" type="button" aria-haspopup="dialog">
+            <span class="photo">[Photo]</span>
+            <span class="p-name">[First Last]</span>
+            <span class="p-title">[Affiliation / role]</span>
+          </button>
+          <div class="bio-data" hidden>
+            <p>[Short bio.]</p>
+            <ul class="bio-links">
+              <li><a href="mailto:[email@berkeley.edu]">Email</a></li>
+              <li><a href="#">Website</a></li>
+              <li><a href="#">Publications</a></li>
+            </ul>
+          </div>
+        </div>
+    </div>
+
+  </div>
+</section>
+</main>
+
+<!-- ===== FOOTER (the same on every page) ===== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <strong>The Hinshaw Lab</strong><br>
+      [Department name] &middot; University of California, Berkeley<br>
+      [Street address], Berkeley, CA [ZIP]<br>
+      <a href="mailto:[lab-email@berkeley.edu]">[lab-email@berkeley.edu]</a>
+    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="team.html">Team</a>
+      <a href="projects.html">Projects</a>
+      <a href="press.html">Press &amp; Presentations</a>
+      <a href="alumni.html">Alumni</a>
+      <a href="resources.html">Resources</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="foot-note">&copy; [Year] The Hinshaw Lab, University of California, Berkeley. Last updated [Month Year].</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Hinshaw Lab | UC Berkeley</title>
+<meta name="description" content="The Hinshaw Lab at UC Berkeley.">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className = "js";</script>
+</head>
+<body class="home">
+
+<!-- ===== MENU BAR (the same on every page; to add or rename a menu item, change it on each page) ===== -->
+<header class="topbar" id="topbar">
+  <div class="bar">
+    <a class="logo" href="index.html" id="logo">Hinshaw Lab</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="index.html" class="current" aria-current="page">Home</a>
+      <a href="team.html">Team</a>
+      <a href="projects.html">Projects</a>
+      <a href="press.html">Press &amp; Presentations</a>
+      <a href="alumni.html">Alumni</a>
+      <a href="resources.html">Resources</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ===== FULL-SCREEN CAMPUS PHOTO =====
+     To change the photo: replace the file images/hero/campus.jpg (keep the same name), or change the name in src below.
+     Tip: a wide photo about 2400 pixels across works well. -->
+<section class="hero" id="top">
+  <img class="hero-img" src="images/hero/campus.jpg" alt="UC Berkeley campus">
+  <div class="hero-text" id="heroText">
+    <h1>The <span class="ac">Hinshaw</span> Lab</h1>
+    <p class="hero-sub">[Department] &middot; UC Berkeley</p>
+  </div>
+  <a class="scroll-cue" href="#lab" aria-label="Scroll down"></a>
+</section>
+
+<!-- ===== THE HINSHAW LAB: research focuses + team photos ===== -->
+<section class="section" id="lab">
+  <div class="wrap lab-grid">
+    <div class="reveal">
+      <p class="eyebrow">About the lab</p>
+      <h2>The Hinshaw Lab</h2>
+      <p class="lead">[Two or three sentences introducing the lab and what it studies.]</p>
+      <div class="focus-list">
+        <!-- Main research focuses. Each box is one focus. -->
+        <div class="card focus">
+          <div class="num">1</div>
+          <div>
+            <h3>[Research focus 1]</h3>
+            <p>[One or two sentences about this research focus.]</p>
+          </div>
+        </div>
+        <div class="card focus">
+          <div class="num">2</div>
+          <div>
+            <h3>[Research focus 2]</h3>
+            <p>[One or two sentences about this research focus.]</p>
+          </div>
+        </div>
+        <div class="card focus">
+          <div class="num">3</div>
+          <div>
+            <h3>[Research focus 3]</h3>
+            <p>[One or two sentences about this research focus.]</p>
+          </div>
+        </div>
+        <!-- COPY a whole "focus" block above to add another research focus. -->
+      </div>
+    </div>
+    <div class="reveal">
+      <!-- Team photos. Replace the three files in images/team/ (team-1.jpg, team-2.jpg, team-3.jpg)
+           or change the names below. Keep the alt text describing the photo. -->
+      <div class="mosaic">
+        <img src="images/team/team-1.jpg" alt="[Describe photo 1]">
+        <img src="images/team/team-2.jpg" alt="[Describe photo 2]">
+        <img src="images/team/team-3.jpg" alt="[Describe photo 3]">
+      </div>
+      <p class="mosaic-caption">[Optional caption, e.g. lab retreat, spring 2026.]</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RECENT LAB NEWS ===== -->
+<section class="section alt" id="news">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">What's new</p>
+      <h2>Recent lab news</h2>
+    </div>
+    <ul class="news-list">
+      <!-- Each <li> is one news item. COPY a whole <li>...</li> to add one.
+           Tag: use class="tag" for an award, class="tag pub" for a publication. -->
+      <li class="card news-item reveal">
+        <div class="news-date">[Mon DD, YYYY]</div>
+        <div>
+          <span class="tag">Award</span>
+          <p>[Short news item. Put a <a href="#">link</a> on the words that should be clickable.]</p>
+        </div>
+      </li>
+      <li class="card news-item reveal">
+        <div class="news-date">[Mon DD, YYYY]</div>
+        <div>
+          <span class="tag pub">Publication</span>
+          <p>[Short news item. Put a <a href="#">link</a> on the words that should be clickable.]</p>
+        </div>
+      </li>
+      <li class="card news-item reveal">
+        <div class="news-date">[Mon DD, YYYY]</div>
+        <div>
+          <span class="tag">Award</span>
+          <p>[Short news item. Put a <a href="#">link</a> on the words that should be clickable.]</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== PHOTO ACROSS THE BOTTOM (the footer sits on top of it) =====
+     To change the photo: replace images/bottom/bottom.jpg (keep the same name). -->
+<section class="bottom-photo">
+  <img src="images/bottom/bottom.jpg" alt="[Describe the photo]">
+
+<!-- ===== FOOTER (the same on every page) ===== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <strong>The Hinshaw Lab</strong><br>
+      [Department name] &middot; University of California, Berkeley<br>
+      [Street address], Berkeley, CA [ZIP]<br>
+      <a href="mailto:[lab-email@berkeley.edu]">[lab-email@berkeley.edu]</a>
+    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="team.html">Team</a>
+      <a href="projects.html">Projects</a>
+      <a href="press.html">Press &amp; Presentations</a>
+      <a href="alumni.html">Alumni</a>
+      <a href="resources.html">Resources</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="foot-note">&copy; [Year] The Hinshaw Lab, University of California, Berkeley. Last updated [Month Year].</div>
+  </div>
+</footer>
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
