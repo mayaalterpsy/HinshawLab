@@ -201,6 +201,8 @@ body.modal-open { overflow: hidden; }
 .bio-links { list-style: none; padding: 0; margin: 1.1em 0 0; display: flex; flex-wrap: wrap; gap: .5em .6em; }
 .bio-links a { display: inline-block; padding: .4em 1em; border: 1.5px solid var(--accent); border-radius: var(--radius-button); text-decoration: none; font-size: .92em; font-weight: 600; }
 .bio-links a:hover { background: var(--accent); color: #fff; }
+.bio-links a.solid { background: var(--accent); color: #fff; }
+.bio-links a.solid:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
 
 /* ---------- PROJECTS ---------- */
 .project { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.5fr); gap: 20px 48px; padding: 40px 0; border-top: 1px solid var(--line); }
