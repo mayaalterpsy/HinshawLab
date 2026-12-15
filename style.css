@@ -49,8 +49,8 @@
   --h1-size: 4rem;        /* Home page title size (page titles on other pages are smaller) */
   --h2-size: 2.2rem;      /* Section heading size */
   --heading-weight: 600;  /* Heading boldness (400 normal, 600, 700 bold) */
-  --bio-vw: 60;           /* Bio pop-up size as a percent of the screen width */
-  --bio-photo: 12em;      /* Headshot size inside the bio pop-up */
+  --bio-vw: 46;           /* Bio pop-up size as a percent of the screen width */
+  --bio-photo: 20em;      /* Headshot size inside the bio pop-up */
   --font: "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   --heading-font: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
 }
@@ -186,11 +186,11 @@ body.home .logo[data-ready] { pointer-events: auto; }
 
 /* ---------- BIO POP-UP ---------- */
 .bio-dialog { border: 0; padding: 0; background: var(--card); color: var(--ink); border-radius: var(--radius-popup); box-shadow: 0 24px 70px rgba(0,0,0,.4);
-  font-size: clamp(15px, calc(var(--bio-vw) * 0.0235vw), 30px);
-  width: min(max(calc(var(--bio-vw) * 1vw), min(calc(100% - 32px), 620px)), calc(100% - 32px)); max-height: calc(100dvh - 40px); }
+  font-size: clamp(13px, 1.05vw, 15px);
+  width: min(max(calc(var(--bio-vw) * 1vw), 460px), calc(100% - 32px)); max-height: min(62dvh, 560px); }
 .bio-dialog::backdrop { background: rgba(7,25,46,.62); backdrop-filter: blur(2px); }
 body.modal-open { overflow: hidden; }
-.bio-inner { position: relative; padding: 1.7em; max-height: calc(100dvh - 40px); overflow-y: auto; }
+.bio-inner { position: relative; padding: 1.7em; max-height: min(62dvh, 560px); overflow-y: auto; }
 .bio-close { position: absolute; top: .7em; right: .7em; width: 1.9em; height: 1.9em; border-radius: 50%; border: 0; background: var(--alt); color: var(--navy); font: inherit; font-size: 1.4em; line-height: 1; cursor: pointer; }
 .bio-close:hover { background: var(--gold); }
 .bio-head { display: flex; gap: 1.2em; align-items: center; margin-bottom: 1.1em; padding-right: 2em; }
@@ -274,6 +274,7 @@ body.modal-open { overflow: hidden; }
 }
 
 /* ---------- TABLETS AND PHONES ---------- */
+@media (max-width: 760px) { .bio-dialog { font-size: 15px; max-height: calc(100dvh - 40px); } .bio-inner { max-height: calc(100dvh - 40px); } }
 @media (max-width: 1020px) {
   .menu-toggle { display: block; }
   .menu { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; background: var(--menu-bg); padding: 6px 20px 22px; max-height: calc(100dvh - 70px); overflow-y: auto; box-shadow: 0 16px 24px rgba(0,0,0,.25); }
