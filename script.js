@@ -59,6 +59,19 @@
   setTimeout(function () { items.forEach(function (e) { if (!e.classList.contains('in') && e.getBoundingClientRect().top < window.innerHeight) e.classList.add('in'); }); }, 1200);
 })();
 
+// ---------- Side pictures: find the uploaded image (jpg, jpeg, png, or webp) or hide the space if there is none ----------
+(function () {
+  document.querySelectorAll('.side-art img[data-base]').forEach(function (img) {
+    var base = img.getAttribute('data-base').replace(/\.(jpe?g|png|webp)$/i, ''), exts = ['jpg', 'jpeg', 'png', 'webp'], i = 0;
+    img.addEventListener('error', function () {
+      i++;
+      if (i < exts.length) img.src = base + '.' + exts[i];
+      else img.parentNode.hidden = true;
+    });
+    img.src = base + '.' + exts[0];
+  });
+})();
+
 // ---------- Bio pop-ups (Team and Alumni pages) ----------
 (function () {
   var cards = document.querySelectorAll('.person-card');
@@ -182,6 +195,8 @@
       { v: '--bio-photo',     label: 'Headshot size in the bio pop-up', kind: 'num', unit: 'em', min: 6, max: 24, step: 0.5 }
     ]},
     { title: 'Photos', items: [
+      { v: '--side-wash',     label: 'Side pictures: white fade over them', kind: 'num', unit: '', min: 0, max: 0.9, step: 0.05 },
+      { v: '--side-gap',      label: 'Side pictures: space from the content', kind: 'num', unit: 'px', min: 0, max: 120, step: 4 },
       { v: '--photo-size',    label: 'Headshot size', kind: 'num', unit: 'px', min: 140, max: 340, step: 10 },
       { v: '--photo-ratio',   label: 'Headshot shape', kind: 'choice', options: [
           opt('Square', { '--photo-ratio': '1 / 1' }), opt('Portrait (4:5)', { '--photo-ratio': '4 / 5' }),

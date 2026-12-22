@@ -42,6 +42,8 @@
   --hero-dim: 0.38;       /* Darkening over the campus photo so the title is readable (0 = none) */
   --menu-pad: 16px;       /* Height of the menu bar */
   --menu-size: 0.88rem;   /* Menu link text size */
+  --side-wash: 0.55;      /* Side pictures: how much white is laid over them (0 = full color, 0.9 = very faint) */
+  --side-gap: 0px;        /* Side pictures: space between them and the page content */
   --head-align: center;   /* Home title alignment */
   --head-items: center;
   --font-size: 17px;      /* Base text size for the whole site */
@@ -267,6 +269,18 @@ body.modal-open { overflow: hidden; }
 .pub-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
 .pub-list li { position: relative; padding-left: 26px; line-height: 1.55; }
 .pub-list li::before { content: ""; position: absolute; left: 0; top: .78em; width: 12px; height: 3px; background: var(--gold); border-radius: 2px; }
+
+/* ---------- SIDE PICTURES (every page except Home): one photo, split in half by the page ---------- */
+.side-art { position: fixed; top: 0; bottom: 0; z-index: -1; pointer-events: none; overflow: hidden;
+  width: max(0px, calc((100% - var(--content-width)) / 2 - var(--side-gap))); }
+.side-art.left { left: 0; }
+.side-art.right { right: 0; }
+/* Both sides use the same photo at double the width of a side: the left side shows its left half, the right side its right half. */
+.side-art img { position: absolute; top: 0; width: 200%; max-width: none; height: 100%; object-fit: cover; display: block; }
+.side-art.left img { left: 0; }
+.side-art.right img { right: 0; }
+.side-art::after { content: ""; position: absolute; inset: 0; background: rgba(255,255,255,var(--side-wash)); }
+.side-art[hidden] { display: none; }
 
 /* ---------- SCROLL REVEAL ---------- */
 .js .reveal { opacity: 0; transform: translateY(20px); transition: opacity .7s ease, transform .7s ease; }
