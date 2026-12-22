@@ -263,6 +263,11 @@ body.modal-open { overflow: hidden; }
 .contact-list dt { font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--accent); }
 .contact-list dd { margin: 2px 0 0; }
 
+/* ---------- PUBLICATIONS ---------- */
+.pub-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+.pub-list li { position: relative; padding-left: 26px; line-height: 1.55; }
+.pub-list li::before { content: ""; position: absolute; left: 0; top: .78em; width: 12px; height: 3px; background: var(--gold); border-radius: 2px; }
+
 /* ---------- SCROLL REVEAL ---------- */
 .js .reveal { opacity: 0; transform: translateY(20px); transition: opacity .7s ease, transform .7s ease; }
 .js .reveal.in { opacity: 1; transform: none; }
