@@ -375,5 +375,49 @@ body.edit-sections section.edit-hidden { display: block; opacity: .3; }
    ===================================================================== */
 /* START MY SETTINGS */
 :root {
+  --radius-button: 999px;
+  --radius-card: 14px;
+  --radius-photo: 14px;
+  --radius-popup: 18px;
+  --space-section: 84px;
+  --content-width: 1120px;
+  --menu-pad: 16px;
+  --people-gap: 28px;
+  --card-pad: 24px;
+  --card-border: 1px;
+  --shadow-strength: 0.08;
+  --bio-vw: 46;
+  --bio-photo: 20em;
+  --side-wash: 0.25;
+  --side-gap: 0px;
+  --photo-size: 220px;
+  --photo-ratio: 4 / 5;
+  --hero-dim: 0.38;
+  --font: "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --heading-font: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --heading-weight: 600;
+  --font-size: 17px;
+  --line-height: 1.65;
+  --h1-size: 4rem;
+  --h2-size: 2.2rem;
+  --menu-size: 0.88rem;
+  --head-align: center;
+  --head-items: center;
+  --navy: #0B2A4A;
+  --menu-bg: #07192E;
+  --accent: #1B7F9E;
+  --accent-dark: #14627C;
+  --gold: #FDB515;
+  --title-accent: #FDB515;
+  --menu-text: #FFFFFF;
+  --paper: #F7F4EC;
+  --alt: #EDE8DB;
+  --card: #FFFFFF;
+  --line: #DDD6C6;
+  --ink: #14202E;
+  --muted: #5A6676;
+  --photo-bg: #DFE4EA;
+  --footer-bg: #07192E;
+  --footer-text: #C8D2E0;
 }
 /* END MY SETTINGS */
