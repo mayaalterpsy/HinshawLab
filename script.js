@@ -197,6 +197,8 @@
     { title: 'Photos', items: [
       { v: '--side-wash',     label: 'Side pictures: white fade over them', kind: 'num', unit: '', min: 0, max: 0.9, step: 0.05 },
       { v: '--side-gap',      label: 'Side pictures: space from the content', kind: 'num', unit: 'px', min: 0, max: 120, step: 4 },
+      { v: '--side-focus-x',  label: 'Side pictures: slide the photo left/right', kind: 'num', unit: '%', min: 0, max: 100, step: 5 },
+      { v: '--side-focus-y',  label: 'Side pictures: slide the photo up/down', kind: 'num', unit: '%', min: 0, max: 100, step: 5 },
       { v: '--photo-size',    label: 'Headshot size', kind: 'num', unit: 'px', min: 140, max: 340, step: 10 },
       { v: '--photo-ratio',   label: 'Headshot shape', kind: 'choice', options: [
           opt('Square', { '--photo-ratio': '1 / 1' }), opt('Portrait (4:5)', { '--photo-ratio': '4 / 5' }),

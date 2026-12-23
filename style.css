@@ -44,6 +44,8 @@
   --menu-size: 0.88rem;   /* Menu link text size */
   --side-wash: 0.55;      /* Side pictures: how much white is laid over them (0 = full color, 0.9 = very faint) */
   --side-gap: 0px;        /* Side pictures: space between them and the page content */
+  --side-focus-x: 50%;    /* Side pictures: which part of the photo shows, left to right (50% = the middle; both sides move together so the split stays exact) */
+  --side-focus-y: 50%;    /* Side pictures: which part of the photo shows, top to bottom */
   --head-align: center;   /* Home title alignment */
   --head-items: center;
   --font-size: 17px;      /* Base text size for the whole site */
@@ -276,7 +278,7 @@ body.modal-open { overflow: hidden; }
 .side-art.left { left: 0; }
 .side-art.right { right: 0; }
 /* Both sides use the same photo at double the width of a side: the left side shows its left half, the right side its right half. */
-.side-art img { position: absolute; top: 0; width: 200%; max-width: none; height: 100%; object-fit: cover; display: block; }
+.side-art img { position: absolute; top: 0; width: 200%; max-width: none; height: 100%; object-fit: cover; object-position: var(--side-focus-x, 50%) var(--side-focus-y, 50%); display: block; }
 .side-art.left img { left: 0; }
 .side-art.right img { right: 0; }
 .side-art::after { content: ""; position: absolute; inset: 0; background: rgba(255,255,255,var(--side-wash)); }
