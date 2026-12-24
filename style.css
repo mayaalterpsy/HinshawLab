@@ -46,7 +46,7 @@
   --side-pos: fixed;      /* Background photo: fixed = stays still while scrolling, absolute = scrolls with the page */
   --page-opacity: 1;      /* Center page over the background photo (1 = solid, 0 = fully see-through) */
   --side-pan: 0.5;        /* Background photo: slide it left (0) to right (1) to choose what shows at the sides */
-  --side-zoom: 1.25;      /* Background photo: how big it is (1 = fits the window; bigger = more room to slide it) */
+  --side-zoom: 1;         /* Background photo: how big it is (1 = fits the window; bigger = more room to slide it) */
   --side-focus-y: 50%;    /* Side pictures: which part of the photo shows, top to bottom */
   --head-align: center;   /* Home title alignment */
   --head-items: center;
