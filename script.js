@@ -199,7 +199,8 @@
       { v: '--side-pos',      label: 'Background photo: stays still or scrolls with the page', kind: 'choice', options: [
           opt('Stays still while you scroll', { '--side-pos': 'fixed' }), opt('Scrolls with the page', { '--side-pos': 'absolute' })] },
       { v: '--page-opacity',  label: 'Center page: how solid it is (lower = see the photo through it)', kind: 'num', unit: '', min: 0, max: 1, step: 0.05 },
-      { v: '--side-focus-x',  label: 'Side pictures: slide the photo left/right', kind: 'num', unit: '%', min: 0, max: 100, step: 5 },
+      { v: '--side-pan',      label: 'Background photo: slide it left/right (changes what shows at the sides)', kind: 'num', unit: '', min: 0, max: 1, step: 0.05 },
+      { v: '--side-zoom',     label: 'Background photo: size (1 = fits the window; bigger = more to slide)', kind: 'num', unit: '', min: 1, max: 2.5, step: 0.05 },
       { v: '--side-focus-y',  label: 'Side pictures: slide the photo up/down', kind: 'num', unit: '%', min: 0, max: 100, step: 5 },
       { v: '--photo-size',    label: 'Headshot size', kind: 'num', unit: 'px', min: 140, max: 340, step: 10 },
       { v: '--photo-ratio',   label: 'Headshot shape', kind: 'choice', options: [
